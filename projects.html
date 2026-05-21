@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Sourav Gupta</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://code.iconify.design/3/3.1.0/iconify.min.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">SOURAV.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#skills">Skills</a></li>
+    <li><a href="index.html#experience">Experience</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- BG Spheres -->
+<div class="sphere" style="width:250px;height:250px;top:60px;right:-80px;opacity:0.4;animation-delay:0s;"></div>
+<div class="sphere" style="width:150px;height:150px;top:40%;left:-50px;opacity:0.3;animation-delay:-2s;"></div>
+
+<!-- PAGE HEADER -->
+<section style="padding:140px 24px 60px;text-align:center;position:relative;">
+  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(168,85,247,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(168,85,247,0.03) 1px,transparent 1px);background-size:60px 60px;pointer-events:none;"></div>
+  <div class="reveal" style="position:relative;z-index:1;">
+    <p class="section-label">Portfolio</p>
+    <h1 class="section-title" style="font-size:clamp(2.5rem,6vw,5rem);">Things I've <span class="gradient-text">Built</span></h1>
+    <p style="color:var(--text-muted);max-width:560px;margin:16px auto 0;font-size:1rem;line-height:1.8;">From ML models to full-stack web apps and Voice AI — <strong style="color:var(--text);">11 completed</strong> projects &amp; <strong style="color:#FCD34D;">1 in progress</strong>.</p>
+
+    <!-- Stats row -->
+    <div style="display:flex;justify-content:center;gap:32px;flex-wrap:wrap;margin-top:28px;">
+      <div style="display:flex;align-items:center;gap:8px;font-size:0.85rem;">
+        <span style="width:10px;height:10px;border-radius:50%;background:#10B981;display:inline-block;"></span>
+        <span style="color:var(--text-muted);">11 Completed</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;font-size:0.85rem;">
+        <span style="width:10px;height:10px;border-radius:50%;background:#F59E0B;display:inline-block;"></span>
+        <span style="color:var(--text-muted);">1 In Progress</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Filter tabs -->
+  <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:32px;position:relative;z-index:1;" class="reveal reveal-delay-1">
+    <button class="filter-btn active" data-filter="all">All Projects</button>
+    <button class="filter-btn" data-filter="web">Web Dev</button>
+    <button class="filter-btn" data-filter="ml">ML / AI</button>
+    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+    <button class="filter-btn" data-filter="python">Python</button>
+  </div>
+</section>
+
+<!-- PROJECTS GRID -->
+<section style="padding:20px 24px 80px;max-width:1200px;margin:0 auto;">
+  <div class="projects-grid" id="projects-grid">
+
+    <!-- ===== PROJECT 12: STOCK PRICE PREDICTION — IN PROGRESS ===== -->
+    <div class="project-card glass-card reveal" data-category="ml python" style="border-color:rgba(245,158,11,0.25);">
+      <div class="project-visual" style="background:linear-gradient(135deg,#1a1200,#2e2000);position:relative;">
+        <div style="position:absolute;top:14px;right:14px;background:rgba(245,158,11,0.15);border:1px solid rgba(245,158,11,0.45);border-radius:100px;padding:4px 12px;font-size:0.68rem;font-weight:700;color:#FCD34D;letter-spacing:0.5px;">🚧 IN PROGRESS</div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">📈</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">Stock Predictor</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCD34D;">LSTM Model</div>
+            <div style="background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCD34D;">NSE / BSE</div>
+            <div style="background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.35);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCD34D;">🚧 Building</div>
+            <div style="background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCD34D;">Time Series</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">LSTM</span>
+          <span class="tech-pill">Pandas</span>
+          <span class="tech-pill">scikit-learn</span>
+          <span class="tech-pill">yfinance</span>
+          <span class="tech-pill">Matplotlib</span>
+        </div>
+        <h3 class="project-title">Stock Price Prediction <span style="font-size:0.68rem;background:rgba(245,158,11,0.15);border:1px solid rgba(245,158,11,0.4);color:#FCD34D;padding:3px 10px;border-radius:100px;font-family:'Poppins',sans-serif;font-weight:600;vertical-align:middle;margin-left:6px;">In Progress</span></h3>
+        <p class="project-desc">A deep learning model using LSTM (Long Short-Term Memory) networks to predict stock prices for NSE/BSE-listed companies. Fetches historical data via yfinance, applies feature engineering on OHLCV data, and forecasts future closing prices. Includes interactive visualizations of predicted vs actual price trends.</p>
+        <div class="project-links">
+          <span class="project-link-disabled"><i class="fa-brands fa-github"></i> GitHub — Coming Soon</span>
+          <span class="project-link-disabled"><i class="fa fa-globe"></i> In Development</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 1: KIIT RAG CHATBOT ===== -->
+    <div class="project-card glass-card reveal" data-category="ml python">
+      <div class="project-visual" style="background:linear-gradient(135deg,#1a0533,#2d1060);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">🤖</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">KIIT-GPT</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(168,85,247,0.12);border:1px solid rgba(168,85,247,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:var(--purple-light);">9,000+ Facts</div>
+            <div style="background:rgba(168,85,247,0.12);border:1px solid rgba(168,85,247,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:var(--purple-light);">41-Page PDF</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Completed</div>
+            <div style="background:rgba(168,85,247,0.12);border:1px solid rgba(168,85,247,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:var(--purple-light);">Hinglish ✓</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">FastAPI</span>
+          <span class="tech-pill">RAG</span>
+          <span class="tech-pill">ChromaDB</span>
+          <span class="tech-pill">Ollama · phi3</span>
+          <span class="tech-pill">sentence-transformers</span>
+        </div>
+        <h3 class="project-title">KIIT-GPT — AI Campus Assistant</h3>
+        <p class="project-desc">A fully offline RAG-based AI chatbot for KIIT University students — no API key, no internet required. Retrieves answers from a 41-page Rule Book PDF and 9,000+ atomic facts using ChromaDB (768-dim embeddings) and phi3 via Ollama. Supports Hinglish queries with auto-translation, persistent multi-session chat history, and a polished dark UI with FastAPI backend.</p>
+        <div class="project-links">
+          <a href="https://github.com/SouravGupta778/KIIT-RAG-CHATBOT" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-link-disabled"><i class="fa fa-desktop"></i> Offline App</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 2: DIY SOLUTIONS ===== -->
+    <div class="project-card glass-card reveal reveal-delay-1" data-category="web fullstack">
+      <div class="project-visual" style="background:linear-gradient(135deg,#0f1f0f,#1a3a1a);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">🔧</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">diysolutions.in</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.25);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ SEO Done</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.25);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Live</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Completed</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.25);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ SMTP</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">HTML/CSS</span>
+          <span class="tech-pill">JavaScript</span>
+          <span class="tech-pill">SEO</span>
+          <span class="tech-pill">SMTP</span>
+          <span class="tech-pill">UI/UX</span>
+        </div>
+        <h3 class="project-title">DIY Solutions Website</h3>
+        <p class="project-desc">Redesigned and redeveloped the complete production website for DIY Solutions, Mumbai — end-to-end. Handled UI/UX design, front-end development, SEO implementation for better search visibility, SMTP-based contact form integration, domain configuration, and full deployment. <strong style="color:#10B981;">Live client project.</strong></p>
+        <div class="project-links">
+          <a href="http://diysolutions.in" target="_blank" class="project-link"><i class="fa fa-globe"></i> Live Site</a>
+          <a href="https://github.com/SouravGupta778" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 3: ODISHA AGRO PREDICTOR ===== -->
+    <div class="project-card glass-card reveal" data-category="ml python">
+      <div class="project-visual" style="background:linear-gradient(135deg,#0f2010,#1a4020);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">🌾</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">Agro Predictor</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.2);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">30% Accuracy</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.2);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">30 Districts</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;" style="grid-column:1/-1;">✓ Completed</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.2);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">GPL-3.0</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">ML / Regression</span>
+          <span class="tech-pill">SQL</span>
+          <span class="tech-pill">HTML/CSS/JS</span>
+        </div>
+        <h3 class="project-title">Odisha Agro Predictor</h3>
+        <p class="project-desc">A statistical model using Multiple Linear Regression (MLR) to predict rice and cereal yield across 30 districts of Odisha, based on rainfall, cropping intensity, and temperature data. Achieved 30–40% accuracy improvement using R², MAE, MSE, and Adjusted R² evaluation metrics. Visualized in an interactive district map.</p>
+        <div class="project-links">
+          <a href="https://github.com/SouravGupta778/OdishaAgroPredictor" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-link-disabled"><i class="fa fa-globe"></i> No Live Demo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 4: VISION X CNN ===== -->
+    <div class="project-card glass-card reveal reveal-delay-1" data-category="ml python">
+      <div class="project-visual" style="background:linear-gradient(135deg,#0f1020,#1a1a40);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">👁️</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">VisionX CNN</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#818CF8;">PSNR &gt; 45dB</div>
+            <div style="background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#818CF8;">MSE &lt; 0.01</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Completed</div>
+            <div style="background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#818CF8;">MIT License</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">OpenCV</span>
+          <span class="tech-pill">CNN</span>
+          <span class="tech-pill">Deep Learning</span>
+          <span class="tech-pill">TensorFlow</span>
+        </div>
+        <h3 class="project-title">VisionX — Low-Light CNN</h3>
+        <p class="project-desc">Image enhancement system for low-light conditions using Convolutional Neural Networks. Achieved PSNR &gt; 45 dB and reduced Mean Squared Error to &lt; 0.01 by optimizing depth-aware feature extraction. End-to-end pipeline covering preprocessing, training, and inference with the LOL dataset.</p>
+        <div class="project-links">
+          <a href="https://github.com/SouravGupta778/VisionX-Enhancing-vision-in-low-light-conditions-using-CNN" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-link-disabled"><i class="fa fa-globe"></i> No Live Demo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 5: MONEY TRACKER ===== -->
+    <div class="project-card glass-card reveal" data-category="web fullstack">
+      <div class="project-visual" style="background:linear-gradient(135deg,#1a1000,#3a2800);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">💰</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">Money Tracker</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCD34D;">50% Less Work</div>
+            <div style="background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCD34D;">Full Stack</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Completed</div>
+            <div style="background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCD34D;">Bharat Intern</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">HTML/CSS</span>
+          <span class="tech-pill">JavaScript</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Express.js</span>
+        </div>
+        <h3 class="project-title">Money Tracker</h3>
+        <p class="project-desc">A full-stack Money Tracker website built with Node.js and MongoDB, enabling users to track expenses and savings efficiently. Implemented a dynamic ledger system that reduced manual financial tracking time by 50% and improved accuracy. Built during Bharat Intern Virtual Internship.</p>
+        <div class="project-links">
+          <a href="https://github.com/SouravGupta778/MONEY-TRACKER" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-link-disabled"><i class="fa fa-globe"></i> No Live Demo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 6: CODSOFT LANDING PAGE ===== -->
+    <div class="project-card glass-card reveal reveal-delay-1" data-category="web">
+      <div class="project-visual" style="background:linear-gradient(135deg,#200a0a,#3a1010);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">🏔️</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">CodSoft Landing</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCA5A5;">40% Faster</div>
+            <div style="background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCA5A5;">Responsive</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Completed</div>
+            <div style="background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCA5A5;">CodSoft</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">HTML</span>
+          <span class="tech-pill">CSS</span>
+          <span class="tech-pill">JavaScript</span>
+        </div>
+        <h3 class="project-title">Mountain Equipment Landing Page</h3>
+        <p class="project-desc">A responsive landing page for a mountain equipment website built during the CodSoft internship. Showcases outdoor gear with a clean, modern layout. Focused on performance optimization — achieving a 40% improvement in page load speed through efficient asset management and CSS optimization.</p>
+        <div class="project-links">
+          <a href="https://github.com/SouravGupta778/CODSOFT-LANDING-PAGE" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-link-disabled"><i class="fa fa-globe"></i> No Live Demo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 7: NETFLIX CLONE ===== -->
+    <div class="project-card glass-card reveal" data-category="web">
+      <div class="project-visual" style="background:linear-gradient(135deg,#1a0000,#3a0000);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="width:60px;height:60px;background:#E50914;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.2rem;letter-spacing:-2px;color:#fff;">N</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">Netflix Clone</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(229,9,20,0.1);border:1px solid rgba(229,9,20,0.25);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCA5A5;">HTML · CSS</div>
+            <div style="background:rgba(229,9,20,0.1);border:1px solid rgba(229,9,20,0.25);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCA5A5;">No JS</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Completed</div>
+            <div style="background:rgba(229,9,20,0.1);border:1px solid rgba(229,9,20,0.25);border-radius:8px;padding:8px;font-size:0.7rem;color:#FCA5A5;">Responsive</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">HTML</span>
+          <span class="tech-pill">CSS</span>
+        </div>
+        <h3 class="project-title">Netflix Page Clone</h3>
+        <p class="project-desc">A pixel-perfect Netflix homepage clone built using only HTML and CSS — no JavaScript. Demonstrates strong CSS skills including flexbox, grid, responsive breakpoints, and visual fidelity in replicating complex real-world UI layouts without any frameworks or libraries.</p>
+        <div class="project-links">
+          <a href="https://github.com/SouravGupta778/NETFLIX-CLONE" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-link-disabled"><i class="fa fa-globe"></i> No Live Demo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 8: REGISTRATION FORM ===== -->
+    <div class="project-card glass-card reveal reveal-delay-1" data-category="web fullstack">
+      <div class="project-visual" style="background:linear-gradient(135deg,#0a1020,#1a2040);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">📋</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">Registration Form</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.2);border-radius:8px;padding:8px;font-size:0.7rem;color:#A5B4FC;">Auth System</div>
+            <div style="background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.2);border-radius:8px;padding:8px;font-size:0.7rem;color:#A5B4FC;">MongoDB</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Completed</div>
+            <div style="background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.2);border-radius:8px;padding:8px;font-size:0.7rem;color:#A5B4FC;">Bharat Intern</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">HTML</span>
+          <span class="tech-pill">CSS</span>
+          <span class="tech-pill">JavaScript</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">MongoDB</span>
+        </div>
+        <h3 class="project-title">Registration Form System</h3>
+        <p class="project-desc">A full-stack dynamic registration form system built during the Bharat Intern Virtual Internship. Features a clean frontend form connected to a Node.js backend that stores user data in MongoDB — with input validation and complete data management capabilities.</p>
+        <div class="project-links">
+          <a href="https://github.com/SouravGupta778/REGISTRATION-FORM" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-link-disabled"><i class="fa fa-globe"></i> No Live Demo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 9: FORMI.AI ===== -->
+    <div class="project-card glass-card reveal" data-category="ml python">
+      <div class="project-visual" style="background:linear-gradient(135deg,#0a1520,#0d2535);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">🎙️</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">FORMI.AI</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(14,165,233,0.1);border:1px solid rgba(14,165,233,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#38BDF8;">Voice AI</div>
+            <div style="background:rgba(14,165,233,0.1);border:1px solid rgba(14,165,233,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#38BDF8;">&lt;800 Tokens</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Completed</div>
+            <div style="background:rgba(14,165,233,0.1);border:1px solid rgba(14,165,233,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#38BDF8;">Retell AI</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">Flask</span>
+          <span class="tech-pill">Retell AI</span>
+          <span class="tech-pill">Jinja</span>
+          <span class="tech-pill">Voice AI</span>
+        </div>
+        <h3 class="project-title">FORMI.AI — Voice AI Chatbot</h3>
+        <p class="project-desc">A Voice AI chatbot for Barbeque Nation built with Retell AI and a Flask REST API. Features multi-state Jinja prompt templates (greeting, booking, modify, cancel, FAQ, fallback), token-limited responses (&lt;800 tokens), structured knowledge base, and post-call Excel logging for business reporting.</p>
+        <div class="project-links">
+          <a href="https://github.com/SouravGupta778/FORMI.AI" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-link-disabled"><i class="fa fa-globe"></i> Intern Assignment</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 10: TIC TAC TOE AI ===== -->
+    <div class="project-card glass-card reveal reveal-delay-1" data-category="ml python">
+      <div class="project-visual" style="background:linear-gradient(135deg,#0d1f0d,#1a3a20);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">🎮</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">Tic-Tac-Toe AI</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#4ADE80;">Minimax</div>
+            <div style="background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#4ADE80;">Unbeatable</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Completed</div>
+            <div style="background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#4ADE80;">Pygame GUI</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">Pygame</span>
+          <span class="tech-pill">Minimax</span>
+          <span class="tech-pill">AI Algorithm</span>
+        </div>
+        <h3 class="project-title">Tic-Tac-Toe with Minimax AI</h3>
+        <p class="project-desc">A Python + Pygame Tic-Tac-Toe game with an unbeatable AI opponent powered by the Minimax Algorithm. Features an interactive GUI, win/loss/tie detection, and restart option. Demonstrates core AI decision-making and game tree search concepts — planned improvements include Alpha-Beta pruning and difficulty levels.</p>
+        <div class="project-links">
+          <a href="https://github.com/SouravGupta778/Tic_Tac_Toe_Game" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-link-disabled"><i class="fa fa-desktop"></i> Desktop App</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECT 11: CODSOFT CALCULATOR ===== -->
+    <div class="project-card glass-card reveal reveal-delay-2" data-category="web">
+      <div class="project-visual" style="background:linear-gradient(135deg,#1a0a20,#2d1040);">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;">
+          <div style="font-size:3rem;">🧮</div>
+          <div style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:rgba(255,255,255,0.9);">Calculator App</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+            <div style="background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.25);border-radius:8px;padding:8px;font-size:0.7rem;color:var(--purple-light);">Responsive</div>
+            <div style="background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.25);border-radius:8px;padding:8px;font-size:0.7rem;color:var(--purple-light);">CodSoft</div>
+            <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:8px;padding:8px;font-size:0.7rem;color:#10B981;">✓ Completed</div>
+            <div style="background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.25);border-radius:8px;padding:8px;font-size:0.7rem;color:var(--purple-light);">Vanilla JS</div>
+          </div>
+        </div>
+      </div>
+      <div class="project-content">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+          <span class="tech-pill">HTML</span>
+          <span class="tech-pill">CSS</span>
+          <span class="tech-pill">JavaScript</span>
+        </div>
+        <h3 class="project-title">Calculator Web App</h3>
+        <p class="project-desc">A responsive calculator web application built with HTML, CSS & JavaScript. Supports basic arithmetic operations (addition, subtraction, multiplication, division), clear (AC) and equals (=) functionality with a clean, user-friendly interface. Built during the CodSoft internship.</p>
+        <div class="project-links">
+          <a href="https://github.com/SouravGupta778/CODSOFT-CALCULATOR" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-link-disabled"><i class="fa fa-globe"></i> No Live Demo</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /projects-grid -->
+
+  <!-- GitHub CTA -->
+  <div class="reveal" style="text-align:center;margin-top:60px;padding:40px;border-top:1px solid rgba(255,255,255,0.06);">
+    <p style="color:var(--text-muted);margin-bottom:20px;">Want to see more? Explore all my repositories on GitHub.</p>
+    <a href="https://github.com/SouravGupta778?tab=repositories" target="_blank" class="btn-outline" style="font-size:0.9rem;">
+      <i class="fa-brands fa-github"></i> View All on GitHub
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="footer-year">2026</span> <a href="index.html">Sourav Gupta</a> · Crafted with 💜 · All rights reserved</p>
+</footer>
+
+<script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
+<script src="js/main.js"></script>
+<script src="js/projects.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+/* Index-specific overrides */
+.cert-card {
+  transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cert-card:hover a {
+  color: var(--purple) !important;
+}

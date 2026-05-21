@@ -1,0 +1,12 @@
+{
+  "name": "sourav/portfolio",
+  "description": "Sourav Gupta Portfolio Website",
+  "require": {
+    "phpmailer/phpmailer": "^6.9"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
